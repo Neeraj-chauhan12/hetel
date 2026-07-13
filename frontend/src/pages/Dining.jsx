@@ -49,7 +49,7 @@ const Dining = () => {
                   {/* <div className='mb-4 inline-flex h-12 w-12 items-center justify-center rounded-3xl bg-accent text-slate-950'>
                    <Knife size={20} />
                   </div> */}
-                  <h3 className='text-xl font-semibold text-white'>{option.title}</h3>
+                  <h3 className='text-xl font-semibold text-slate-950'>{option.title}</h3>
                   <p className='mt-3 text-slate-300'>{option.description}</p>
                 </div>
               ))}
@@ -66,7 +66,7 @@ const Dining = () => {
             </div>
             <div className='rounded-[2rem] border border-white/10 bg-white/5 p-8 shadow-premium'>
               <p className='text-sm uppercase tracking-[0.28em] text-accent'>Chef's Table</p>
-              <h3 className='mt-3 text-3xl font-semibold text-white'>Meet our culinary director.</h3>
+              <h3 className='mt-3 text-3xl font-semibold text-slate-950'>Meet our culinary director.</h3>
               <p className='mt-4 leading-7 text-slate-300'>Chef Julian Morrow leads our kitchen with precise technique, creative regional menus, and an enduring passion for premium flavors.</p>
             </div>
           </div>
@@ -83,22 +83,22 @@ const Dining = () => {
           <form className='rounded-[3rem] border border-white/10 bg-white/5 p-8 shadow-premium'>
             <div className='grid gap-4 sm:grid-cols-2'>
               <label className='block text-sm text-slate-400'>Name</label>
-              <input name='name' value={reservation.name} onChange={handleChange} className='w-full rounded-3xl border border-white/10 bg-transparent px-4 py-4 text-white outline-none placeholder:text-slate-500' placeholder='Your name' />
+              <input name='name' value={reservation.name} onChange={handleChange} className='w-full rounded-3xl border border-white/10 bg-transparent px-4 py-4 text-slate-950 outline-none placeholder:text-slate-500' placeholder='Your name' />
 
               <label className='block text-sm text-slate-400'>Email</label>
-              <input name='email' value={reservation.email} onChange={handleChange} className='w-full rounded-3xl border border-white/10 bg-transparent px-4 py-4 text-white outline-none placeholder:text-slate-500' placeholder='you@example.com' />
+              <input name='email' value={reservation.email} onChange={handleChange} className='w-full rounded-3xl border border-white/10 bg-transparent px-4 py-4 text-slate-950 outline-none placeholder:text-slate-500' placeholder='you@example.com' />
 
               <label className='block text-sm text-slate-400'>Date</label>
-              <input name='date' value={reservation.date} onChange={handleChange} type='date' className='w-full rounded-3xl border border-white/10 bg-transparent px-4 py-4 text-white outline-none' />
+              <input name='date' value={reservation.date} onChange={handleChange} type='date' className='w-full rounded-3xl border border-white/10 bg-transparent px-4 py-4 text-slate-950 outline-none' />
 
               <label className='block text-sm text-slate-400'>Time</label>
-              <input name='time' value={reservation.time} onChange={handleChange} type='time' className='w-full rounded-3xl border border-white/10 bg-transparent px-4 py-4 text-white outline-none' />
+              <input name='time' value={reservation.time} onChange={handleChange} type='time' className='w-full rounded-3xl border border-white/10 bg-transparent px-4 py-4 text-slate-950 outline-none' />
             </div>
 
             <div className='mt-4 grid gap-4 sm:grid-cols-2'>
               <div>
                 <label className='block text-sm text-slate-400'>Guests</label>
-                <select name='guests' value={reservation.guests} onChange={handleChange} className='mt-2 w-full rounded-3xl border border-white/10 bg-transparent px-4 py-4 text-white outline-none'>
+                <select name='guests' value={reservation.guests} onChange={handleChange} className='mt-2 w-full rounded-3xl border border-white/10 bg-transparent px-4 py-4 text-slate-950 outline-none'>
                   {['2', '3', '4', '5+'].map(option => (
                     <option key={option} value={option}>{option}</option>
                   ))}
@@ -106,7 +106,7 @@ const Dining = () => {
               </div>
               <div>
                 <label className='block text-sm text-slate-400'>Special Request</label>
-                <input type='text' className='mt-2 w-full rounded-3xl border border-white/10 bg-transparent px-4 py-4 text-white outline-none placeholder:text-slate-500' placeholder='Dietary preferences' />
+                <input type='text' className='mt-2 w-full rounded-3xl border border-white/10 bg-transparent px-4 py-4 text-slate-950 outline-none placeholder:text-slate-500' placeholder='Dietary preferences' />
               </div>
             </div>
 
